@@ -235,7 +235,9 @@ public class DSFlightTest {
                 .regBtnClick();
         new DSFlightsRegPage(credentials, 0)
                 .checkFieldsValidChars()
-                .checkFieldsValidNumbers();
+                .checkFieldsValidNumbers()
+                .checkFieldsInValidChars()
+                .checkFieldsInValidNumbers();
 
         dsFlightsLoginPage.logout();
     }

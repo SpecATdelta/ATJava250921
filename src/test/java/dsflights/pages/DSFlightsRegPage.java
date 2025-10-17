@@ -42,11 +42,25 @@ public class DSFlightsRegPage {
         assert passengerName.getValue().matches(regex);
         return this;
     }
+    public DSFlightsRegPage checkFieldsInValidChars() {
+        passengerName.setValue("31415926");
+        completeReg.click();
+        registrationMessage.shouldHave(text("ФИО должно содержать только русские буквы, пробелы и дефис."));
+        passengerName.setValue(aUser.fio());
+        return this;
+    }
 
     public DSFlightsRegPage checkFieldsValidNumbers() {
         passportNumber.shouldBe(Condition.value(aUser.passport()));
         String regex = "^[\\d\\s]+$";
         assert passportNumber.getValue().matches(regex);
+        return this;
+    }
+    public DSFlightsRegPage checkFieldsInValidNumbers() {
+        passportNumber.setValue(aUser.username());
+        completeReg.click();
+        registrationMessage.shouldHave(text("Номер паспорта должен содержать только цифры и пробелы."));
+        passportNumber.setValue(aUser.passport());
         return this;
     }
 

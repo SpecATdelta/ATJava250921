@@ -1,11 +1,9 @@
-package endtest;
-
 import com.codeborne.selenide.Configuration;
 import com.codeborne.selenide.SelenideElement;
 import com.codeborne.selenide.logevents.SelenideLogger;
-import endtest.pages.EndTestDetailsPage;
-import endtest.pages.EndTestLoginPage;
-import endtest.pages.EndTestMainPage;
+import pages.EndTestDetailsPage;
+import pages.EndTestLoginPage;
+import pages.EndTestMainPage;
 import io.qameta.allure.selenide.AllureSelenide;
 import org.junit.jupiter.api.*;
 

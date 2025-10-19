@@ -1,4 +1,4 @@
-package endtest.pages;
+package pages;
 
 import com.codeborne.selenide.SelenideElement;
 

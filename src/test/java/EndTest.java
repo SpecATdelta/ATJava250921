@@ -24,7 +24,7 @@ public class EndTest {
     @BeforeAll
     static void before_all(TestInfo test_info) {
         Configuration.browser = (System.getenv("browser") != null) ? System.getenv("browser") : "firefox";
-        Configuration.headless = false;
+        Configuration.headless = true;
         SelenideLogger.addListener("allure", new AllureSelenide());
     }
 

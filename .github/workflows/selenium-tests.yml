@@ -27,7 +27,7 @@ jobs:
           distribution: 'temurin'
 
       - name: Run tests
-        run: ./gradlew clean test -Dselenide.headless=true --tests "endtest/EndTest"
+        run: ./gradlew clean test -Dselenide.headless=true --tests "EndTest"
         continue-on-error: true
 
       - name: Allure Report
